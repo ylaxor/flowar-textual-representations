@@ -140,5 +140,4 @@ def plot_transfer_results(
         print(f"Figure saved to {path}")
     else:
         show()
-
     return fig, ax

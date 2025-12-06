@@ -64,4 +64,3 @@ def get_ground_truth_windows(
     if not use_idle:
         windows = [w for w in windows if w.label != "OTHER"]
     return windows
-    return windows

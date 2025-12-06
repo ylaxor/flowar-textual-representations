@@ -482,6 +482,3 @@ class LSTMClassifier(BaseEstimator, ClassifierMixin):
             else:
                 raise ValueError(f"Invalid parameter {param}")
         return self
-        return self
-        return self
-        return self
