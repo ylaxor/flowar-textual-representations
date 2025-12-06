@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+- family-names: "Ncibi"
+  given-names: "Ali"
+  orcid: "https://orcid.org/0009-0004-2605-4936"
+title: "Towards Domain-Robust Activity Recognition using Textual Representations of Binary Sensor Events"
+version: "0.0.1"
+doi: XX.XXXX/XXX.XXX
+date-released: "2025-12-06"
+url: "https://github.com/ylaxor/adl-recognition-via-text/"

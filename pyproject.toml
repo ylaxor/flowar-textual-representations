@@ -1,0 +1,27 @@
+[project]
+name = "flowar-textual-representations"
+version = "0.0.1"
+description = "Towards Domain-Robust Activity Recognition using Textual Representations of Binary Sensor Events."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "gensim",
+    "google-auth",
+    "gspread",
+    "ipykernel",
+    "ipywidgets",
+    "lightning",
+    "matplotlib",
+    "num2words",
+    "pingouin>=0.5.5",
+    "python-dotenv",
+    "scikit-learn",
+    "seaborn",
+    "sentence-transformers",
+    "statsmodels",
+    "streamlit",
+    "tensorboardx",
+    "toml",
+    "torch<2.7",
+    "umap-learn",
+]
